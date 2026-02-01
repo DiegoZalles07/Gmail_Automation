@@ -1,0 +1,2 @@
+python-dotenv==1.0.1
+#the other libraries are part of "Standard Library" so you don't have to install them
